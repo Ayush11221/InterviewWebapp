@@ -1,0 +1,66 @@
+services:
+  - type: keyvalue
+    name: interview-redis
+    plan: free
+    ipAllowList: []
+    maxmemoryPolicy: noeviction
+
+  - type: web
+    name: interview-api
+    runtime: docker
+    plan: free
+    dockerfilePath: infra/docker/api.Dockerfile
+    dockerContext: .
+    healthCheckPath: /up
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "5046"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: EMBED_WORKER
+        value: "true"
+      - key: MIGRATE_ON_BOOT
+        value: "true"
+      - key: JOBS_MODE
+        value: queue
+      - key: DB_SSL
+        value: require
+      - key: REQUIRE_EMAIL_VERIFICATION
+        value: "false"
+      - key: MAIL_MODE
+        value: smtp
+      - key: SMTP_PORT
+        value: "587"
+      - key: REDIS_URL
+        fromService:
+          type: keyvalue
+          name: interview-redis
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: REFRESH_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: TOTP_ENCRYPTION_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: APP_WEB_URL
+        sync: false
+      - key: PUBLIC_API_URL
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: MAIL_FROM
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: BOOTSTRAP_ADMIN_EMAIL
+        sync: false
