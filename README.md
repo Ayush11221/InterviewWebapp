@@ -1,278 +1,166 @@
+<h1 align="center">InterviewWebapp (<code>interviewAI</code>)</h1>
+
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="Euron Open Conversation: self-hosted AI mock interviews over live voice, with plans from a resume or job description, code questions, proctoring and scored reports" width="100%">
+  An AI mock interviewer you actually talk to — upload a resume or paste a job description to generate a tailored interview plan, practice out loud over real-time voice with follow-up cross-questions, solve coding rounds in an in-browser editor, and review scored reports with actionable feedback and PDF export.
 </p>
 
 <p align="center">
-  <img alt="Open source" src="https://img.shields.io/badge/open_source-%E2%9D%A4-6d52f0?style=flat">
+  <a href="https://interview-webapp-six.vercel.app"><img alt="Live App" src="https://img.shields.io/badge/Live_App-interview--webapp--six.vercel.app-0a0f1c?style=flat&logo=vercel&logoColor=white"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3b82f6?style=flat"></a>
   <img alt="Node.js 22 LTS" src="https://img.shields.io/badge/node-22_LTS-339933?style=flat&logo=nodedotjs&logoColor=white">
   <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat&logo=typescript&logoColor=white">
   <img alt="Next.js 15" src="https://img.shields.io/badge/Next.js-15-000000?style=flat&logo=nextdotjs&logoColor=white">
   <img alt="PostgreSQL 16" src="https://img.shields.io/badge/PostgreSQL-16-4169e1?style=flat&logo=postgresql&logoColor=white">
-  <img alt="Redis 7" src="https://img.shields.io/badge/Redis-7-dc382d?style=flat&logo=redis&logoColor=white">
-  <img alt="OpenAI Realtime" src="https://img.shields.io/badge/voice-OpenAI_Realtime-412991?style=flat&logo=openai&logoColor=white">
-  <img alt="Gemini Live" src="https://img.shields.io/badge/voice-Gemini_Live-4285f4?style=flat&logo=googlegemini&logoColor=white">
-  <img alt="WebRTC" src="https://img.shields.io/badge/transport-WebRTC-333333?style=flat&logo=webrtc&logoColor=white">
-  <img alt="Terraform" src="https://img.shields.io/badge/IaC-Terraform-7b42bc?style=flat&logo=terraform&logoColor=white">
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-ready-ff9900?style=flat&logo=amazonwebservices&logoColor=white">
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-BullMQ-dc382d?style=flat&logo=redis&logoColor=white">
+  <img alt="Google Gemini" src="https://img.shields.io/badge/AI-Google_Gemini-4285f4?style=flat&logo=googlegemini&logoColor=white">
+  <img alt="Vercel + Render + Neon" src="https://img.shields.io/badge/Deploy-Vercel_%2B_Render_%2B_Neon-6d52f0?style=flat">
 </p>
 
 <p align="center">
-  <a href="https://github.com/euron-sde-team/euron-open-real-time-ai-conversation-system/stargazers"><img alt="Star this repo" src="https://img.shields.io/github/stars/euron-sde-team/euron-open-real-time-ai-conversation-system?style=social&label=Star%20this%20repo"></a>
-  <a href="https://github.com/euron-sde-team/euron-open-real-time-ai-conversation-system/fork"><img alt="Fork" src="https://img.shields.io/github/forks/euron-sde-team/euron-open-real-time-ai-conversation-system?style=social&label=Fork"></a>
-  <a href="https://github.com/euron-sde-team/euron-open-real-time-ai-conversation-system/watchers"><img alt="Watch" src="https://img.shields.io/github/watchers/euron-sde-team/euron-open-real-time-ai-conversation-system?style=social&label=Watch"></a>
-  <br>
-  <a href="https://github.com/euron-sde-team/euron-open-real-time-ai-conversation-system/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/euron-sde-team/euron-open-real-time-ai-conversation-system?style=flat&color=6d52f0"></a>
-  <a href="https://github.com/euron-sde-team/euron-open-real-time-ai-conversation-system/pulls"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-34d399?style=flat"></a>
-  <a href="https://github.com/euron-sde-team/euron-open-real-time-ai-conversation-system/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/euron-sde-team/euron-open-real-time-ai-conversation-system?style=flat&color=8b95a8"></a>
-  <img alt="Runs locally with no API key" src="https://img.shields.io/badge/runs_locally-no_API_key_needed-0a0f1c?style=flat">
-  <br>
-  <a href="#built-by-the-team-behind-euron"><img alt="Built by the team behind Euron" src="https://img.shields.io/badge/built_by-Euron-4f46e5?style=flat"></a>
+  <a href="https://github.com/Ayush11221/InterviewWebapp/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Ayush11221/InterviewWebapp?style=social"></a>
+  <a href="https://github.com/Ayush11221/InterviewWebapp/fork"><img alt="Forks" src="https://img.shields.io/github/forks/Ayush11221/InterviewWebapp?style=social"></a>
+  <a href="https://github.com/Ayush11221/InterviewWebapp/issues"><img alt="Issues" src="https://img.shields.io/github/issues/Ayush11221/InterviewWebapp?style=flat&color=6d52f0"></a>
+  <a href="https://github.com/Ayush11221/InterviewWebapp/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Ayush11221/InterviewWebapp?style=flat&color=8b95a8"></a>
 </p>
 
 <p align="center">
-  <b><a href="#-quickstart">Quickstart</a></b> ·
-  <b><a href="#️-architecture">Architecture</a></b> ·
-  <b><a href="#-explore-the-repository">Explore the repo</a></b> ·
-  <b><a href="docs/api/rest-contract.md">API reference</a></b> ·
-  <b><a href="docs/api/realtime.md">Realtime</a></b> ·
-  <b><a href="#️-deploy-to-aws">Deploy</a></b> ·
-  <b><a href="docs/architecture/security.md">Security</a></b> ·
-  <b><a href="#-documentation">Docs</a></b>
+  <b><a href="#live-deployment-0month-stack">Live App</a></b> ·
+  <b><a href="#what-we-customized">Customizations</a></b> ·
+  <b><a href="#screenshots">Screenshots</a></b> ·
+  <b><a href="#architecture">Architecture</a></b> ·
+  <b><a href="#deploy-your-own-vercel-render-neon">Cloud Deploy</a></b> ·
+  <b><a href="#run-locally-docker-compose">Local Quickstart</a></b> ·
+  <b><a href="#testing">Testing</a></b> ·
+  <b><a href="#documentation">Docs</a></b>
 </p>
 
-**Euron Open Conversation** is an open-source, self-hosted **AI mock interviewer you talk to**. Upload
-a resume or paste a job description, and it writes a realistic interview plan: an introduction,
-rounds on the candidate's own stack and projects, a coding round when the role calls for one,
-behavioural questions and a closing round. Then an AI interviewer holds the interview out loud,
-in real time, over **OpenAI Realtime** or **Gemini Live**: it asks each question, listens, asks two
-to four follow-ups like a real interviewer, and moves on. Afterwards every answer is scored for
-domain knowledge and communication, with strengths, gaps, concrete suggestions and, for code, a
-corrected snippet. It is MIT-licensed and part of the open-source initiative of **ENGAGESPHERE
-TECHNOLOGY PRIVATE LIMITED**.
-
-Candidates can practise with **proctoring** (camera presence and tab checks that run in the browser,
-with video never leaving the device), answer coding questions in an in-room editor, read a full
-report with round-by-round scores and the transcript, download it as a PDF, and share it through a
-revocable link. Admins run the deployment from an `/admin` control plane: users, monthly
-allowances of interviews and voice minutes, text and voice models with prices for a cost estimate,
-interview metadata (never transcripts), shared links, settings and the audit log.
-
-The parts that usually go wrong in voice AI apps are designed in, not bolted on:
-
-- **The server writes the interviewer, not the browser.** Instructions are built on the server from
-  the stored plan and locked into a short-lived provider credential. The browser never sees a
-  provider key and never sends instructions, so a candidate cannot turn the interviewer into a
-  free general-purpose voice assistant.
-- **Scores come from the server.** The browser reports what was said; a background job scores it
-  with a text model. The API rejects any rating a client tries to send.
-- **Voice time is measured and capped on the server.** Each session has a hard length from the
-  monthly allowance, time is booked from the server's clock, abandoned sessions are swept, and
-  OpenAI calls are hung up when their time is over.
-- **Resumes are never stored.** A resume is read in memory, turned into a plan and a short summary,
-  and dropped; the planning job's payload leaves the queue as soon as it finishes.
-
-Everything runs on a laptop with no API key at all: a deterministic stand-in writes plans and
-scores, and a stub interviewer speaks with the browser's own voice while you type or dictate. An
-AWS emulator stands in for SES and Secrets Manager, and it deploys to AWS with the same Terraform.
+Built on top of the MIT-licensed **[Euron Open Conversation](LICENSE)** open-source architecture, **InterviewWebapp** adapts and extends the platform for practical day-to-day mock interviews powered by Google Gemini on a **$0/month cloud stack** (Vercel Hobby + Render Free + Neon Free Postgres), while remaining fully runnable locally via Docker Compose (with optional offline stub providers) or on AWS via Terraform.
 
 <p align="center">
-  <img src="docs/assets/tour.gif" alt="Product tour: a plan written from a job description, the live room with the interviewer and the transcript, a coding question in the editor, and the scored report" width="100%">
+  <img src="docs/assets/tour.gif" alt="Product tour: a plan written from a job description, the live room with Avani and the transcript, a coding question in the editor, and the scored report" width="100%">
 </p>
 
 > [!NOTE]
-> Everything in the tour and the screenshots ran for real on a laptop: the API's real provider
-> adapters talking to the local stand-ins over the same wire formats the real providers use. The
-> stub interviewer stands in for the realtime voice, which needs an OpenAI or Gemini key; add one
-> and the same room holds the interview out loud. `make up && make demo` reproduces it.
-
-<h3 align="center">Built by the team behind Euron</h3>
-
-<p align="center">
-  <sub>Euron Open Conversation is part of the open-source initiative of ENGAGESPHERE TECHNOLOGY PRIVATE LIMITED, made by the people who build<br>the platforms below. If you like how this repository is built, come and see what we build with it.</sub>
-</p>
-
-<p align="center">
-  <a href="https://euron.one"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/euron-dark.svg"><img src="docs/assets/brand/euron-light.svg" alt="Euron: learn the latest technologies from industry experts. Visit euron.one" width="31%"></picture></a>
-  <a href="https://euronsystems.com"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/euron-systems-dark.svg"><img src="docs/assets/brand/euron-systems-light.svg" alt="Euron Systems: the SaaS platform for educators and creators. Visit euronsystems.com" width="31%"></picture></a>
-  <a href="https://alphaeuron.com"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/alpha-euron-dark.svg"><img src="docs/assets/brand/alpha-euron-light.svg" alt="Alpha Euron: where school kids grow creativity and tech skills with AI. Visit alphaeuron.com" width="31%"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://www.instagram.com/euron_official"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.linkedin.com/company/euronone/posts/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://x.com/euron712"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://www.youtube.com/@Euron-official"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://whatsapp.com/channel/0029VaeeJwq9RZAfPW9P2l07"><img src="https://img.shields.io/badge/WhatsApp_channel-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp channel"></a>
-</p>
+> Our hosted deployment runs live on **Google Gemini** (`https://interview-webapp-six.vercel.app`), while local Docker development also supports deterministic offline stub providers (`make up && make demo`) with zero API keys required.
 
 ---
 
-## 📚 Table of contents
+## Table of contents
 
-- [Why Euron Open Conversation](#-why-euron-open-conversation)
-- [At a glance](#-at-a-glance)
-- [Screenshots](#️-screenshots)
-- [Features](#-features)
-- [Architecture](#️-architecture)
-  - [One question, from credential to score](#one-question-from-credential-to-score)
-  - [How each provider keeps the interviewer on script](#how-each-provider-keeps-the-interviewer-on-script)
-  - [Data model](#data-model)
-- [Tech stack](#-tech-stack)
-- [Prerequisites](#-prerequisites)
-- [Quickstart](#-quickstart)
-- [Use real voice models](#-use-real-voice-models)
-- [Explore the repository](#-explore-the-repository)
-- [API](#-api)
-- [Configuration](#️-configuration)
-- [Deploy to AWS](#️-deploy-to-aws)
-- [Security model](#-security-model)
-- [Testing](#-testing)
-- [Documentation](#-documentation)
-- [Roadmap](#️-roadmap)
-- [FAQ](#-faq)
-- [Contributing, security and license](#-contributing-security-and-license)
+- [Live deployment ($0/month stack)](#live-deployment-0month-stack)
+- [What we customized](#what-we-customized)
+- [At a glance](#at-a-glance)
+- [Screenshots](#screenshots)
+- [Architecture](#architecture)
+- [Tech stack](#tech-stack)
+- [Explore the repository](#explore-the-repository)
+- [Deploy your own (Vercel, Render, Neon)](#deploy-your-own-vercel-render-neon)
+- [Run locally (Docker Compose)](#run-locally-docker-compose)
+- [Deploy to AWS (Terraform)](#deploy-to-aws-terraform)
+- [API and configuration](#api-and-configuration)
+- [Testing](#testing)
+- [Documentation](#documentation)
+- [Credits, security, and license](#credits-security-and-license)
 
 ---
 
-## 💡 Why Euron Open Conversation
+## Live deployment (`$0/month` stack)
 
-Practising an interview alone is hard: a list of questions does not push back, and recording
-yourself does not ask "why that design?". Voice models can now hold a real conversation, but most
-demos that wire one up hand the browser a key or let the page write the model's instructions, trust
-whatever score the page reports, and count no minutes. That is fine for a demo and ruinous for a
-deployment that anyone can sign up to.
+**Web App:** **https://interview-webapp-six.vercel.app**
 
-Euron Open Conversation is a complete mock-interview product you run yourself, with those edges
-done and tested:
+| Component | Platform (Free Tier) | How it is configured |
+|---|---|---|
+| **Web Frontend** (`apps/web`) | **Vercel Hobby** | Next.js 15 App Router configured via [`vercel.json`](vercel.json) (`rootDirectory: apps/web`, `outputDirectory: .next`); proxies `/api/*` to the backend via `API_INTERNAL_URL` so auth cookies stay first-party. |
+| **API + Worker** (`apps/api`) | **Render Free** (Docker) | Deployed via [`render.yaml`](render.yaml) (`interview-api`) with `MIGRATE_ON_BOOT=true` and `EMBED_WORKER=true` so Express and the BullMQ worker run together in one container. |
+| **Queue & Live State** | **Render Key Value Free** | Managed Redis-compatible store (`interview-redis` in [`render.yaml`](render.yaml)) backing BullMQ queues, rate limits, and Gemini multi-turn conversation state. |
+| **Database** | **Neon Free Postgres** | Managed PostgreSQL 16 connected via direct URI with `DB_SSL=require`. |
+| **AI Voice & Scoring** | **Google Gemini Free Tier** | Plans, scoring, turn transcription/dialogue, and streaming TTS using `GEMINI_API_KEY`. |
 
-- **Questions about you, not a textbook.** Plans name your projects, companies and stack (or the
-  job's responsibilities), with a coding round for technical roles and descriptive round names.
-  You can review and edit every question before you start.
-- **An interviewer that listens.** Live voice with interruption, follow-ups that build on what you
-  said, typed answers when speaking is not possible, and a code editor for coding questions.
-- **Honest scores.** Server-side scoring on a published rubric, the same for every answer, with an
-  empty answer scored at the floor, and feedback you can act on.
-- **Costs you can control.** Monthly interviews and voice minutes by tier and per person, a hard
-  session length, server-measured time, and an estimated cost per model on the admin overview.
-- **Privacy by construction.** Resumes are never stored; admins see metadata, never transcripts;
-  shared links leave the transcript out unless the owner includes it.
+> [!TIP]
+> **Cold-start note:** Render's free web tier sleeps after ~15 minutes of inactivity. The very first request after idle (such as **Sign in** or **Create account**) takes ~30–60 seconds while the API container wakes up; subsequent requests are fast.
 
-## 📊 At a glance
+---
+
+## What we customized
+
+Compared to the base repository, this fork includes several reliability, UX, quota, and deployment improvements:
+
+1. **Deterministic Server-Mediated Gemini Voice + Streaming TTS Pipeline**
+   - [`apps/api/src/integrations/realtime/gemini-turn.ts`](apps/api/src/integrations/realtime/gemini-turn.ts), [`apps/web/src/lib/realtime/gemini.ts`](apps/web/src/lib/realtime/gemini.ts), [`apps/web/src/lib/realtime/voice.ts`](apps/web/src/lib/realtime/voice.ts), [`apps/web/src/components/room/room-view.tsx`](apps/web/src/components/room/room-view.tsx)
+   - Replaced fragile bidirectional Live WebSocket VAD drops with a turn-based audio endpoint (`POST /api/interviews/:id/live/:sid/turn`): captures `16kHz` mono RIFF WAV via a phase-continuous resampler (`makeResampler`), `MediaStreamTrackProcessor` with automatic `ScriptProcessorNode` fallback, and adaptive ambient noise-floor VAD (`550ms` pre-roll, `1600ms` post-speech commit, **Done speaking**, and **Interrupt** controls).
+   - Evaluates turns across a multi-model fallback chain (`gemini-3.5-flash-lite` → `gemini-flash-lite-latest` → `gemini-3-flash-preview` with `thinkingBudget: 0`) inside an `8.5s` per-call / `22s` total deadline (safely below Next.js rewrite timeouts), and streams `24kHz` PCM16 TTS over SSE (`gemini-3.8-flash-lite-tts`, `gemini-3.8-flash-tts`, `gemini-3.1-flash-tts-preview`) with rate-limit cooldown tracking and female-voice browser `speechSynthesis` fallback.
+
+2. **Natural Interview Flow & Grounded Scoring**
+   - [`apps/api/src/services/interview/prompts.ts`](apps/api/src/services/interview/prompts.ts), [`apps/api/src/jobs/interview.jobs.ts`](apps/api/src/jobs/interview.jobs.ts), [`apps/web/src/components/report/report-body.tsx`](apps/web/src/components/report/report-body.tsx)
+   - Uses local time-of-day greetings, carries conversational context across questions, short-circuits silent/empty answers (`scoreAnswer` assigns floor ratings without wasting LLM calls), and adds a prioritized **Improvement checklist** (`Action` / `Gap` items sorted lowest-scoring first) to reports and PDF exports.
+
+3. **Unlimited Personal Quotas & Friend-Group Access Control**
+   - [`db/migrations/0002_unlimited_default.sql`](db/migrations/0002_unlimited_default.sql), [`apps/api/src/security/passwords.ts`](apps/api/src/security/passwords.ts), [`apps/api/src/services/auth.service.ts`](apps/api/src/services/auth.service.ts), [`apps/web/src/components/admin/pages/settings.tsx`](apps/web/src/components/admin/pages/settings.tsx)
+   - Default tier sets `monthly_interviews = NULL` (unlimited), `monthly_voice_minutes = NULL` (unlimited), and `max_session_minutes = 120` per live question.
+   - Streamlined passwords to `6`–`128` characters, supports `REQUIRE_EMAIL_VERIFICATION=false` for instant sign-up without SMTP, adds `BOOTSTRAP_ADMIN_EMAIL` to auto-promote the owner's account to `ADMIN` on registration, and expands `INVITE_ONLY` mode to support **exact email addresses** alongside email domains.
+
+4. **One-Container Worker & Boot-Time Catalog Seeding**
+   - [`apps/api/src/index.ts`](apps/api/src/index.ts), [`apps/api/src/demo/catalog.ts`](apps/api/src/demo/catalog.ts), [`render.yaml`](render.yaml), [`vercel.json`](vercel.json), [`apps/web/next.config.ts`](apps/web/next.config.ts)
+   - Supports `EMBED_WORKER=true` and `MIGRATE_ON_BOOT=true` for single-service free-tier hosting, and automatically seeds Google Gemini defaults (`gemini-3.5-flash-lite` + `gemini-2.5-flash-native-audio-preview-12-2025`) on a fresh database when `GEMINI_API_KEY` is configured.
+
+---
+
+## At a glance
 
 | | |
 |---|---|
-| **Apps** | Web app (Next.js) with the live room and the `/admin` control plane, API, background worker, and a stubs server standing in for the text and realtime providers |
-| **Interviews** | Plans from a resume (PDF, DOCX) or a job description, editable before the start; rounds, follow-ups, coding questions, typed answers, pause and continue |
-| **Voice** | OpenAI Realtime over WebRTC (handshake through the API's relay, which also works on networks that block the provider) and Gemini Live over WebSocket, with server-locked instructions |
-| **Reports** | Overall, domain and communication scores per round and per question, feedback, corrected code, transcript, proctoring events, PDF export, revocable share links |
-| **Proctoring** | Face presence with a self-hosted MediaPipe detector and tab checks, in the browser only; events on the report |
-| **Control plane** | Users and roles, quota tiers and overrides, text and voice models with a test call and prices, settings and feature switches, interviews (metadata), shared links, audit log, usage and cost overview |
-| **Mobile-ready API** | Native token mode, a DOM-free typed client, every flow over plain REST |
-| **Tests** | 232 unit, 150 integration on real Postgres and Redis, 8 browser end-to-end |
+| **Apps** | Next.js 15 web app (`apps/web`), Express 5 API + BullMQ worker (`apps/api`), local provider stubs (`apps/stubs`) |
+| **Interviews** | Plans generated from a resume (`PDF` / `DOCX`, parsed in memory and never stored) or job description; editable rounds & questions before starting |
+| **Voice & Code** | Gemini turn-based voice + streaming TTS (or OpenAI Realtime WebRTC, or local stub), typed answer mode, and CodeMirror 6 editor (`Python`, `JS`, `TS`, `Java`, `C++`, `Go`, `SQL`) |
+| **Reports** | Overall, domain, and communication scores per round & question, improvement checklist, feedback, corrected code snippets, transcripts, PDF export, and revocable share links |
+| **Proctoring** | Browser-only MediaPipe face presence & tab-switch checks (video never leaves the device); events recorded on the candidate's report |
+| **Control Plane (`/admin`)** | Users & roles, quota tiers & overrides, text/realtime models with live test calls, feature flags, registration allowlist (`OPEN` / `INVITE_ONLY` / `CLOSED`), shared links, usage overview, and audit log |
 | **License** | MIT |
 
-## 🖼️ Screenshots
+---
+
+## Screenshots
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/assets/screenshots/01-home.png" alt="Home: two ways to start, this month's allowance and recent interviews with scores"><br><sub><b>Home.</b> Start from a resume or a job description; recent interviews with their scores.</sub></td>
-    <td width="50%"><img src="docs/assets/screenshots/02-new-interview.png" alt="New interview from a job description with company, role, description and the proctoring switch"><br><sub><b>New interview.</b> Paste a job description, or drop a resume that is read once and never stored.</sub></td>
+    <td width="50%"><img src="docs/assets/screenshots/01-home.png" alt="Home: two ways to start and recent interviews with scores"><br><sub><b>Home.</b> Start from a resume or a job description; review recent interviews and scores.</sub></td>
+    <td width="50%"><img src="docs/assets/screenshots/02-new-interview.png" alt="New interview from a job description or resume with proctoring switch"><br><sub><b>New interview.</b> Paste a job description, or drop a resume that is read once and never stored.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/assets/screenshots/03-plan.png" alt="The interview plan: rounds with descriptive names and the questions, ready to start"><br><sub><b>The plan.</b> Rounds written for this job, every question editable before the start.</sub></td>
-    <td><img src="docs/assets/screenshots/04-room.png" alt="The live room: the interviewer orb, the question and the live transcript"><br><sub><b>The live room.</b> The interviewer asks and follows up; the transcript fills in as you speak.</sub></td>
+    <td><img src="docs/assets/screenshots/03-plan.png" alt="Interview plan with editable rounds and questions"><br><sub><b>The plan.</b> Tailored rounds, with every question editable before you begin.</sub></td>
+    <td><img src="docs/assets/screenshots/04-room.png" alt="Live interview room with Avani orb, prompt and live transcript"><br><sub><b>The live room.</b> Avani asks and follows up while the live transcript updates.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/assets/screenshots/05-code.png" alt="A coding question with the problem on the left and the code editor on the right"><br><sub><b>Coding questions.</b> The problem beside an editor in the question's language.</sub></td>
-    <td><img src="docs/assets/screenshots/06-report.png" alt="The report: overall, domain and communication scores and a table of rounds"><br><sub><b>The report.</b> Scores per round, then every question with feedback.</sub></td>
+    <td><img src="docs/assets/screenshots/05-code.png" alt="Coding question beside CodeMirror editor"><br><sub><b>Coding questions.</b> Prompt on the left, CodeMirror editor in the target language on the right.</sub></td>
+    <td><img src="docs/assets/screenshots/06-report.png" alt="Scored report with overall, domain and communication ratings"><br><sub><b>The report.</b> Overall, domain, and communication scores by round and question.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/assets/screenshots/07-feedback.png" alt="One question expanded: analysis, strengths, things to improve, suggestions and a corrected snippet"><br><sub><b>Feedback.</b> Analysis, strengths, gaps, what to try next, and corrected code.</sub></td>
-    <td><img src="docs/assets/screenshots/08-shared.png" alt="A shared report opened without an account"><br><sub><b>Shared report.</b> A read-only link, transcript left out unless the owner includes it.</sub></td>
+    <td><img src="docs/assets/screenshots/07-feedback.png" alt="Question feedback with strengths, gaps, suggestions and corrected snippet"><br><sub><b>Feedback.</b> Analysis, strengths, improvement checklist items, and corrected code.</sub></td>
+    <td><img src="docs/assets/screenshots/08-shared.png" alt="Read-only shared report"><br><sub><b>Shared report.</b> Revocable read-only link with optional transcript visibility.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/assets/screenshots/09-settings.png" alt="Settings: voice model, voice, transcription language and the proctoring default"><br><sub><b>Settings.</b> Voice model and voice, transcription language, proctoring default, shared links.</sub></td>
-    <td><img src="docs/assets/screenshots/10-admin-overview.png" alt="Admin overview with users, interviews, voice minutes, estimated cost and a daily chart"><br><sub><b>Admin overview.</b> Interviews, voice minutes, estimated cost and usage by model.</sub></td>
+    <td><img src="docs/assets/screenshots/09-settings.png" alt="User settings for voice model, voice, language and proctoring"><br><sub><b>Settings.</b> Voice model, voice selection, transcription language, and proctoring defaults.</sub></td>
+    <td><img src="docs/assets/screenshots/10-admin-overview.png" alt="Admin overview metrics"><br><sub><b>Admin overview.</b> Users, interviews, voice minutes, estimated cost, and usage charts.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/assets/screenshots/11-admin-interviews.png" alt="Admin interviews list with owner, status, answered count, score and voice minutes"><br><sub><b>Admin, Interviews.</b> Metadata only: transcripts and answers stay private.</sub></td>
-    <td><img src="docs/assets/screenshots/12-admin-models.png" alt="Admin models: text and voice models with providers, voices and the test button"><br><sub><b>Admin, Models.</b> Text models plan and score; voice models hold the interview.</sub></td>
+    <td><img src="docs/assets/screenshots/11-admin-interviews.png" alt="Admin interviews metadata table"><br><sub><b>Admin interviews.</b> Metadata only — candidate transcripts and answers stay private.</sub></td>
+    <td><img src="docs/assets/screenshots/12-admin-models.png" alt="Admin models configuration"><br><sub><b>Admin models.</b> Text models plan/score; realtime models hold the live interview.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/assets/screenshots/13-admin-quotas.png" alt="Admin quotas: tiers with monthly interviews, voice minutes and session length"><br><sub><b>Admin, Quotas.</b> Monthly interviews and voice minutes per tier, with per-person overrides.</sub></td>
-    <td><img src="docs/assets/screenshots/14-dark.png" alt="The report in dark mode"><br><sub><b>Dark mode.</b> Every screen, as a token swap.</sub></td>
+    <td><img src="docs/assets/screenshots/13-admin-quotas.png" alt="Admin quota tiers"><br><sub><b>Admin quotas.</b> Tiers and per-user overrides.</sub></td>
+    <td><img src="docs/assets/screenshots/14-dark.png" alt="Dark mode view"><br><sub><b>Dark mode.</b> Supported across every screen.</sub></td>
   </tr>
 </table>
 
-## ✨ Features
+---
 
-**For candidates**
-
-- Plans from a resume (PDF or DOCX, checked by its bytes) or from a company, role and job description;
-  round names that say what each round is about; edit, add or remove questions before the start.
-- A live voice interview: the interviewer greets you, asks, listens with server voice activity
-  detection, follows up and moves on; say "next question" or press the button any time.
-- Typed answers instead of speaking, a pause that keeps your place, and a clock per question.
-- Coding questions in a CodeMirror editor (Python, JavaScript, TypeScript, Java, C++, Go, SQL), reviewed
-  for correctness, complexity and edge cases, with a corrected snippet when one helps.
-- Optional proctoring: face presence and tab checks, events on the report, video never uploaded.
-- A report with overall, domain and communication scores, a row per round, feedback per question,
-  the transcript and submitted code, a PDF, and share links with optional expiry.
-- Settings for the voice model, the voice, the transcription language and the proctoring default;
-  account security with two-step sign-in, sessions, data export and account deletion.
-
-**For admins**
-
-- Users, roles, suspensions and bans; quota tiers with monthly interviews, voice minutes and a
-  maximum session length, plus per-person overrides.
-- Providers and models: TEXT models write plans and score answers, REALTIME models hold the
-  interview; voices per model; prices per million tokens and per voice minute for the cost estimate;
-  a Test button that makes a real call or mints a real credential.
-- The interviewer's name and house rules, feature switches (resume upload, job descriptions, code
-  questions, proctoring, sharing, PDF export), registration mode, retention.
-- An overview of users, interviews, answers, voice minutes, average score and estimated cost; the
-  interviews list (metadata only); shared links with revoke; the audit log.
-
-## 🏗️ Architecture
+## Architecture
 
 <p align="center">
-  <img src="docs/assets/diagrams/context.svg" alt="Context diagram: the browser, the Next.js web app, the Express API and the BullMQ worker on PostgreSQL and Redis; the API mints realtime credentials and the browser streams audio straight to OpenAI or Gemini; the worker calls a text model" width="100%">
+  <img src="docs/assets/diagrams/context.svg" alt="Context diagram: browser, Next.js web app, Express API, BullMQ worker, PostgreSQL and Redis" width="100%">
 </p>
 
-One TypeScript monorepo, one API image with three commands (API, worker, migrations), one web image.
-The browser talks only to the web origin, which proxies `/api` to the API, so the refresh cookie is
-first-party. Live audio is the exception: it flows between the browser and the voice provider,
-authorised by a credential the API minted seconds earlier for exactly one question.
-
-### One question, from credential to score
-
-<p align="center">
-  <img src="docs/assets/diagrams/live-session.svg" alt="Sequence: the browser asks the API for a live session; the API checks owner and quota, builds instructions and mints a locked credential; the browser connects; at the end the API books time and hangs up, the browser posts the transcript and a worker scores it" width="100%">
-</p>
-
-1. `POST /api/interviews/:id/live` checks the owner and the monthly voice allowance under a
-   per-user advisory lock, closes any other open session of that person, builds the interviewer's
-   instructions from the stored plan and the running summary, and mints a credential that expires
-   for new connections within two minutes.
-2. The browser connects: OpenAI over plain WebRTC with the SDP offer sent to the API's relay (which
-   records the call id), Gemini Live over its WebSocket with a one-use ephemeral token, or the local
-   stub.
-3. The interviewer asks, follows up and calls `end_question`, a tool with no arguments. Or the
-   candidate presses Next question, or the question's time runs out.
-4. The browser ends the session; the API books the seconds it measured and hangs up the OpenAI call.
-   Then it posts the transcript (or the code), and a worker job scores it.
-
-### How each provider keeps the interviewer on script
-
-| Provider | Credential | Instructions | Session length |
-|---|---|---|---|
-| OpenAI Realtime | `client_secrets` with the full session: model, instructions, the tool, voice, transcription, server VAD | Set by the server. The web client never sends `session.update`; OpenAI does not lock the session, so a determined user could change it from developer tools, which the threat model covers | The server hangs the call up at the end, at the session's maximum, or when the sweeper expires it |
-| Gemini Live | A one-use ephemeral token with `liveConnectConstraints` and locked fields | Locked by Google: a different config from the browser is ignored | The token expires at the session's maximum |
-| Stub | A signed local token | The server sends the lines to speak | Ended by the browser or the sweeper |
-
-Details, and why the OpenAI transport is a hundred lines of WebRTC instead of an SDK:
-[docs/architecture/realtime-and-providers.md](docs/architecture/realtime-and-providers.md).
+The browser only talks to the web origin (`https://interview-webapp-six.vercel.app`), which rewrites `/api/:path*` to the API backend so refresh cookies stay first-party (`httpOnly`, scoped to `/api/auth`). Provider API keys never leave the server.
 
 ### Data model
 
@@ -291,255 +179,179 @@ erDiagram
   models ||--o{ usage_daily : meters
 ```
 
-`interviews.plan` holds the rounds as JSON and freezes when the first live session opens.
-`answers` holds one row per question, written by the browser's submit and scored only by the worker.
-`usage_daily` holds counts and seconds, never text, so deleting an interview never gives quota back.
-Every table: [docs/architecture/data-model.md](docs/architecture/data-model.md).
+### Key security & privacy guarantees
 
-## 🧰 Tech stack
+- **Server-owned interviewer instructions:** Prompts and round context are constructed on the server from the stored plan and stored in Redis / provider constraints; the browser cannot inject custom instructions.
+- **Server-side scoring:** Scoring runs asynchronously in BullMQ jobs (`interview.jobs.ts`); client requests cannot submit scores or ratings.
+- **No stored resumes:** Uploaded `PDF`/`DOCX` resumes are extracted in memory (`unpdf` / `mammoth`), converted into the plan and short candidate summary, and discarded.
+- **Owner-scoped isolation:** Unowned interview/report/share IDs return `404`, and `/admin` views display counts and metadata only — never candidate transcripts or answers.
+- **Strict security headers:** Per-request CSP nonces ([`apps/web/src/middleware.ts`](apps/web/src/middleware.ts)), `X-Frame-Options: DENY`, `Permissions-Policy` scoped to `(self)`, and sanitized untrusted-input fencing.
 
-| Layer | Choice |
+Details: [`docs/architecture/security.md`](docs/architecture/security.md) and [`docs/architecture/threat-model.md`](docs/architecture/threat-model.md).
+
+---
+
+## Tech stack
+
+| Layer | Technology |
 |---|---|
-| Web | Next.js 15 (App Router), React 19, TanStack Query, Radix UI, Tailwind CSS, CodeMirror 6 |
-| Voice in the browser | Plain WebRTC for OpenAI Realtime, `@google/genai` for Gemini Live, Web Speech for the stub |
-| Proctoring | MediaPipe face detector, WebAssembly served from the app's own origin |
-| API | Node.js 22, Express 5, Kysely on PostgreSQL 16, zod, pdfkit |
-| Jobs | BullMQ on Redis 7 |
-| Text models | OpenAI, Anthropic and Gemini native APIs, and the OpenAI-compatible format, through plain `fetch` |
-| Documents | unpdf and mammoth, in memory |
-| Mail | Amazon SES (or SMTP, or a local outbox) |
-| Infrastructure | Terraform, ECS Fargate, ALB, CloudFront and WAF, RDS, ElastiCache, KMS, SES, Secrets Manager, CloudWatch |
-| Local AWS | The Floci emulator (SES, KMS, Secrets Manager) and Mailpit |
-| Tooling | pnpm workspaces, Turborepo, TypeScript strict, Vitest, Playwright, ESLint |
+| **Frontend** | Next.js 15 (App Router), React 19, TanStack Query, React Hook Form, Radix UI, Tailwind CSS, CodeMirror 6 |
+| **Voice & Speech** | Gemini multi-turn audio + `24kHz` streaming TTS (with browser `speechSynthesis` fallback), OpenAI Realtime (WebRTC), Local Stub |
+| **Proctoring** | MediaPipe Tasks Vision (WebAssembly self-hosted in `apps/web/public`) |
+| **Backend** | Node.js 22, Express 5, Kysely + PostgreSQL 16, `zod`, `pdfkit`, `bcryptjs`, `unpdf`, `mammoth` |
+| **Background Jobs** | BullMQ on Redis 7 / Render Key Value (separately or embedded via `EMBED_WORKER=true`) |
+| **LLM Support** | Google Gemini, OpenAI, Anthropic, and OpenAI-compatible endpoints |
+| **Cloud & Infra** | Vercel + Render Blueprint ([`render.yaml`](render.yaml)) + Neon Postgres, Docker Compose, Terraform for AWS |
+| **Tooling** | pnpm 9 workspaces, Turborepo, TypeScript strict, Vitest, Playwright, ESLint |
 
-## 📋 Prerequisites
+---
 
-- Docker with Compose v2 (about 4 GB of memory for the containers)
-- Node.js 22 and pnpm 9 (only to run tests or develop outside Docker)
-- For real voice: an OpenAI or Gemini API key; a browser with a microphone (and a camera for
-  proctoring)
-- For AWS: an account, a domain in Route 53 with an ACM certificate, and Terraform 1.10 or later
+## Explore the repository
 
-No AWS account and no model key are needed to run it locally.
-
-## 🚀 Quickstart
-
-```bash
-git clone https://github.com/euron-sde-team/euron-open-real-time-ai-conversation-system.git
-cd euron-open-real-time-ai-conversation-system
-make up      # the stack on emulated AWS, provisioned by the same Terraform as production
-make demo    # demo people, two finished interviews with reports, one plan ready to start
-```
-
-Open http://localhost:3550 and sign in as `priya.nair@example.com` (finished interviews and a plan
-ready to start) or `admin@example.com` (the control plane) with the password `make demo` prints.
-Every demo account shares it.
-
-| URL | What |
-|---|---|
-| http://localhost:3550 | The app (and `/admin`) |
-| http://localhost:5046/api/ready | The API readiness check |
-| http://localhost:8066 | Mailpit: every email the app sends |
-| http://localhost:5139 | The stubs: text model and realtime credential stand-ins |
-
-Locally the planner and scorer are deterministic stand-ins and the interviewer is the stub voice,
-so you can try every screen without a key. `make help` lists every target;
-[docs/guides/quickstart-local.md](docs/guides/quickstart-local.md) explains each step.
-
-## 🎙️ Use real voice models
-
-1. Put a key in `deploy/compose/.env`: `OPENAI_API_KEY=sk-...` and or `GEMINI_API_KEY=...`, or
-   several at once with `PROVIDER_KEYS={"openai":"sk-...","gemini":"..."}`.
-2. `make up` again. The starter catalogue already lists `gpt-realtime`, `gpt-realtime-mini` and
-   Gemini Live, plus text models for planning and scoring; a provider appears as soon as its key is
-   configured.
-3. In **Admin, Models**, choose the default voice and text models, add prices if you want a cost
-   estimate, and press **Test**: for a voice model it mints a real credential without opening a call.
-
-Use headphones: the browser's echo cancellation does most of the work, headphones do the rest.
-Details for every provider: [docs/guides/providers.md](docs/guides/providers.md).
-
-## 🧭 Explore the repository
-
-```
+```text
 apps/
-  api/          Express API and worker (one image, two commands)
+  api/          Express 5 API + BullMQ workers (supports embedded worker mode)
     src/
-      routes/                 every endpoint, with its contract in a doc comment
-      services/interview/     plans, prompts, live sessions, answers, reports, PDF
-      integrations/realtime/  OpenAI client secrets and hang-up, Gemini ephemeral tokens, stub
-      integrations/llm/       text models: OpenAI, Anthropic, Gemini, OpenAI-compatible
-      jobs/                   plan, score, hang up, sweep, upkeep
-  web/          Next.js: the app, the live room, the shared report, /admin
-    src/lib/realtime/         the three browser transports and proctoring
-  stubs/        dependency-free provider stand-ins for development and tests
+      routes/                 REST routes with OpenAPI doc metadata
+      services/interview/     Planning, prompts, live sessions, answers, PDF reports
+      integrations/realtime/  Gemini turn/TTS pipeline, OpenAI client secrets, stub
+      integrations/llm/       Gemini, OpenAI, Anthropic, OpenAI-compatible adapters
+      jobs/                   plan, score, hangup, sweep, upkeep
+  web/          Next.js 15 frontend, live room, reports, /admin control plane
+    src/lib/realtime/         Gemini WAV/VAD + SSE client, OpenAI WebRTC, female TTS voice selector
+  stubs/        Zero-dependency local stand-ins for offline development and tests
 packages/
-  types/        the API contract
-  api-client/   typed client for web and React Native
-  ui/           design tokens and primitives
-db/migrations/  one SQL migration
-deploy/compose/ the local stack (Floci, Mailpit, stubs)
-infra/          Terraform modules and environments, Dockerfiles
-docs/           architecture, ADRs, API, guides
-e2e/            Playwright end-to-end tests
+  types/        Shared TypeScript DTO contracts
+  api-client/   DOM-free typed API client
+  ui/           Design tokens and shared UI components
+db/migrations/  Forward-only PostgreSQL migrations (0001_init, 0002_unlimited_default)
+deploy/compose/ Local Docker Compose stack (Floci AWS emulator, Mailpit, stubs)
+infra/          Dockerfiles + Terraform modules and AWS environments
+render.yaml     Render Blueprint (interview-redis + interview-api)
+vercel.json     Vercel build configuration for apps/web
+docs/           Architecture docs, ADRs, API specs, and guides
+e2e/            Playwright end-to-end suite
 ```
 
-[docs/guides/walkthrough.md](docs/guides/walkthrough.md) follows one interview from the upload to
-the report, naming every file on the way.
+---
 
-## 🔌 API
+## Deploy your own (Vercel, Render, Neon)
 
-- [REST contract](docs/api/rest-contract.md): envelopes, error codes, pagination, auth modes and
-  rate limits.
-- [Realtime](docs/api/realtime.md): live session grants, the three transports, the SDP relay, and
-  ending a question.
-- [OpenAPI 3.1](docs/api/openapi.yaml): 78 operations, generated from the route files
-  (`pnpm openapi`, checked in CI with `--check`).
-- [`@open-conversation/api-client`](packages/api-client): the typed client the web app uses, ready
-  for a mobile app.
+You can deploy an identical `$0/month` instance from this repository:
 
+### 1. Database (Neon Free)
+1. Create a free PostgreSQL database in **Neon**.
+2. Copy the **Direct** connection string (`postgresql://...` — avoid the pooled `-pooler` host so DDL migrations & advisory locks work reliably).
+
+### 2. Backend + Redis (Render Blueprint)
+1. In Render, choose **New → Blueprint** and connect your fork of this repository (uses [`render.yaml`](render.yaml)).
+2. Render creates `interview-redis` (Free Key Value) and `interview-api` (Free Docker web service), auto-generates `JWT_SECRET` and `REFRESH_SECRET`, and prompts for:
+   - `DATABASE_URL` — your Neon direct Postgres URL (`DB_SSL=require` is pre-set in `render.yaml`)
+   - `TOTP_ENCRYPTION_KEY` — 64-char random hex string (`openssl rand -hex 32`)
+   - `GEMINI_API_KEY` — from [Google AI Studio](https://aistudio.google.com/)
+   - `APP_WEB_URL`, `PUBLIC_API_URL`, `CORS_ORIGINS` — set to your Vercel URL once created (e.g. `https://your-app.vercel.app`)
+   - `BOOTSTRAP_ADMIN_EMAIL` — your personal email so signing up automatically promotes you to `ADMIN`
+   - Optional SMTP vars (`MAIL_FROM`, `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS`) if you enable `REQUIRE_EMAIL_VERIFICATION=true` or password-reset emails.
+
+### 3. Frontend (Vercel Hobby)
+1. Import the repo into Vercel and set:
+   - **Root Directory:** `apps/web` (with **Include files outside the root directory** enabled so pnpm workspace packages resolve)
+   - **Framework Preset:** Next.js (uses [`vercel.json`](vercel.json))
+2. Add environment variables on **Production** (and **Preview**):
+   - `API_INTERNAL_URL` = `https://<your-render-service>.onrender.com`
+   - `PUBLIC_API_URL` = `/api`
+   - `REALTIME_ORIGINS` = `wss://generativelanguage.googleapis.com`
+3. After Vercel assigns your production domain (for example `https://your-app.vercel.app`), update `APP_WEB_URL`, `PUBLIC_API_URL`, and `CORS_ORIGINS` on Render to match it.
+
+### 4. First-time admin & invite-only lock
+1. Visit `/signup` on your deployed app and register using your `BOOTSTRAP_ADMIN_EMAIL`.
+2. Open `/admin/settings` → **Sign-up** ([`settings.tsx`](apps/web/src/components/admin/pages/settings.tsx)):
+   - Change **Who can create an account** to **Only people with an allowed email or domain**.
+   - Add your friends' exact emails (e.g. `alex@example.org`) or approved domains, then click **Save changes**.
+
+---
+
+## Run locally (Docker Compose)
+
+### Prerequisites
+- Docker with Compose v2 (~4 GB RAM)
+- Node.js 22 and pnpm 9 (only needed if running host-side lint/typecheck/unit tests)
+- Optional: `GEMINI_API_KEY` (or `OPENAI_API_KEY`) for real voice interviews; no keys needed for offline stub mode
+
+### macOS / Linux / WSL (`make`)
 ```bash
-# Plan an interview from the command line
-TOKEN=$(curl -s localhost:5046/api/auth/login -H 'content-type: application/json' \
-  -d '{"login":"priya.nair@example.com","password":"<demo password>"}' | jq -r .accessToken)
-curl -s localhost:5046/api/interviews/from-job-description -H "authorization: Bearer $TOKEN" \
-  -H 'content-type: application/json' \
-  -d '{"company":"Example Labs","role":"Backend Engineer","jobDescription":"Build Node.js services on Postgres, own reliability for payment flows, and mentor two engineers."}'
+git clone https://github.com/Ayush11221/InterviewWebapp.git
+cd InterviewWebapp
+make up      # generates deploy/compose/.env and starts web, api, worker, postgres, redis, mailpit, stubs
+make demo    # seeds demo accounts and sample interviews (prints the generated password)
 ```
 
-## ⚙️ Configuration
+### Windows PowerShell (Docker Compose)
+Generate secrets in `deploy/compose/.env` (for example via Git Bash `./scripts/gen-local-env.sh`), optionally set `GEMINI_API_KEY=...` and `REQUIRE_EMAIL_VERIFICATION=false` in `deploy/compose/.env`, and start the stack:
 
-Every variable is declared once in [`apps/api/src/core/config.ts`](apps/api/src/core/config.ts) and
-documented in [docs/guides/configuration.md](docs/guides/configuration.md). A production API refuses
-to boot with development secrets, a localhost web URL, missing CORS origins, mail to a local outbox
-or inline jobs.
-
-## ☁️ Deploy to AWS
-
-```bash
-make aws-plan ENV=aws-dev     # terraform plan for infra/terraform/envs/aws-dev
-make aws-deploy ENV=aws-dev   # build and push images, apply, run migrations
+```powershell
+docker compose --env-file deploy/compose/.env -f deploy/compose/compose.yaml up -d --build --wait
 ```
 
-ECS Fargate behind one load balancer, RDS PostgreSQL, ElastiCache Redis, SES, Secrets Manager and
-KMS, with CloudFront and WAF optional in dev and on in prod. Provider keys live in Secrets Manager,
-never in the database. [docs/guides/deploy-aws.md](docs/guides/deploy-aws.md) walks through the first
-deploy and [docs/guides/operations.md](docs/guides/operations.md) through running it.
-
-## 🔐 Security model
-
-- **Ownership is a 404.** Every interview, answer, live session, report and share route is scoped by
-  owner; another person's interview does not exist for you.
-- **Admins cannot read interviews.** The control plane shows metadata, counts and scores; there is no
-  endpoint that returns someone's summary, answers or transcript.
-- **Untrusted text is fenced.** Resumes, job descriptions and transcripts reach a model inside a
-  marked block it is told to treat as material, never as instructions, and every model output is
-  checked by a schema before it is stored.
-- **Keys never reach the browser.** Provider keys come from the environment or Secrets Manager; the
-  browser gets a credential for one question that expires within minutes.
-- **Strict headers.** A per-request Content-Security-Policy with a nonce, `wasm-unsafe-eval` only for
-  the face detector, `connect-src` limited to the realtime origin, and camera and microphone
-  allowed for this origin only.
-
-The full picture, including what is not enforceable (a candidate can type a different transcript of
-their own answer; an OpenAI session can be altered from developer tools until the server hangs it
-up): [docs/architecture/security.md](docs/architecture/security.md) and
-[docs/architecture/threat-model.md](docs/architecture/threat-model.md).
-
-## 🧪 Testing
-
-```bash
-pnpm lint && pnpm typecheck && pnpm test        # unit tests in every package
-make test-integration                          # the API against real Postgres and Redis
-make e2e                                       # Playwright against the running stack
-```
-
-| Suite | Count | Where |
-|---|---|---|
-| API unit | 84 | `apps/api/test/unit` |
-| API integration | 150 | `apps/api/test/integration`, against Postgres 16 and Redis 7 with the stubs in-process |
-| Web unit and components | 95 | `apps/web/test` |
-| API client and UI kit | 47 | `packages/api-client/test`, `packages/ui/test` |
-| Stubs | 6 | `apps/stubs/test` |
-| End to end | 8 | `e2e/tests`, Chromium against the stack on the stub voice, including an axe accessibility check |
-
-The integration suite proves the guarantees above: another user gets 404 on every interview route,
-a client cannot send ratings or instructions, the instructions locked into an OpenAI client secret
-come from the stored plan, parallel requests cannot draw past a quota, voice time is capped and
-measured on the server, and no response or table ever contains a provider key.
-[docs/guides/testing.md](docs/guides/testing.md) has the details.
-
-## 📖 Documentation
-
-| | |
+| Service | Local URL |
 |---|---|
-| Architecture | [HLD](docs/architecture/HLD.md), [LLD](docs/architecture/LLD.md), [interview engine](docs/architecture/interview-engine.md), [realtime and providers](docs/architecture/realtime-and-providers.md), [data model](docs/architecture/data-model.md), [quotas](docs/architecture/quotas.md) |
-| Security | [security](docs/architecture/security.md), [threat model](docs/architecture/threat-model.md) |
-| Decisions | [architecture decision records](docs/architecture/adr) |
-| API | [REST contract](docs/api/rest-contract.md), [realtime](docs/api/realtime.md), [OpenAPI](docs/api/openapi.yaml) |
-| Guides | [quickstart](docs/guides/quickstart-local.md), [configuration](docs/guides/configuration.md), [providers](docs/guides/providers.md), [deploy to AWS](docs/guides/deploy-aws.md), [operations](docs/guides/operations.md), [testing](docs/guides/testing.md), [troubleshooting](docs/guides/troubleshooting.md), [walkthrough](docs/guides/walkthrough.md), [mobile clients](docs/guides/mobile-clients.md) |
+| Web App & `/admin` | http://localhost:3550 |
+| API Health / Readiness | http://localhost:5046/api/ready |
+| Mailpit (captured local emails) | http://localhost:8066 |
+| Local Model/Voice Stubs | http://localhost:5139 |
 
-## 🗺️ Roadmap
+---
 
-- A server sideband for OpenAI sessions, so the server can also watch and correct the live session.
-- Interviewer personas and difficulty levels chosen per interview.
-- A React Native client on the existing native token mode and API client.
-- Panel interviews with more than one interviewer voice.
+## Deploy to AWS (Terraform)
 
-## ❓ FAQ
+Full AWS ECS Fargate + RDS + ElastiCache + CloudFront + KMS + SES + Secrets Manager Terraform configs are preserved under `infra/terraform`:
 
-<details>
-<summary><b>Do I need an API key to try it?</b></summary>
+```bash
+make aws-plan ENV=aws-dev
+make aws-deploy ENV=aws-dev
+```
 
-No. `make up && make demo` runs everything with deterministic stand-ins: plans and scores come from
-the stubs server and the interviewer speaks with your browser's built-in voice while you type or
-dictate. A real voice interview needs an OpenAI or Gemini key.
-</details>
+See [`docs/guides/deploy-aws.md`](docs/guides/deploy-aws.md) and [`docs/guides/operations.md`](docs/guides/operations.md).
 
-<details>
-<summary><b>Which models can I use?</b></summary>
+---
 
-For the live interview, OpenAI Realtime models (`gpt-realtime`, `gpt-realtime-mini`) and Gemini Live
-models. For planning and scoring, any OpenAI, Anthropic or Gemini text model, or anything that
-speaks the OpenAI chat format (OpenRouter, Groq, a local Ollama).
-</details>
+## API and configuration
 
-<details>
-<summary><b>Is my resume stored?</b></summary>
+- [REST Contract](docs/api/rest-contract.md) — auth cookies vs `X-Client: native` tokens, pagination, error envelopes, and rate limits.
+- [Realtime Protocol](docs/api/realtime.md) — voice transports, turn endpoints, and OpenAI SDP relay.
+- [OpenAPI 3.1 Spec](docs/api/openapi.yaml) — generated directly from the Express route files (`pnpm openapi`, checked via `pnpm openapi --check`).
+- [Configuration Guide](docs/guides/configuration.md) — environment variables declared in [`apps/api/src/core/config.ts`](apps/api/src/core/config.ts).
 
-No. It is read in memory to write the plan and a short summary for the interviewer, then dropped.
-The text passes through the job queue only until the planning job finishes. You can regenerate a
-plan from a job description, but not from a resume, for that reason.
-</details>
+---
 
-<details>
-<summary><b>Can admins listen to or read my interview?</b></summary>
+## Testing
 
-No. Audio never reaches the server at all: it goes from your browser to the voice provider.
-Transcripts are stored for your report, and only you (and whoever you share a link with, if you
-include the transcript) can read them. Admins see titles, counts, scores and minutes.
-</details>
+```bash
+pnpm lint                   # ESLint across apps and packages
+pnpm typecheck              # TypeScript strict checks across workspaces
+pnpm test                   # Unit & component tests (API, Web, api-client, UI, Stubs)
+make test-integration       # API integration tests against real PostgreSQL + Redis
+make e2e                    # Playwright end-to-end + axe accessibility tests
+bash scripts/check-sanitization.sh   # Secret, email, and IP leak guard
+```
 
-<details>
-<summary><b>Does proctoring upload my video?</b></summary>
+See [`docs/guides/testing.md`](docs/guides/testing.md) for details.
 
-No. The face detector runs in your browser. Only events such as "no face in view" or "left the tab"
-are sent, with their time and question, and they appear on your report.
-</details>
+---
 
-<details>
-<summary><b>My network blocks the voice connection. What can I do?</b></summary>
+## Documentation
 
-For OpenAI the handshake goes through this app's own origin, which fixes networks that only block
-the provider's API domain. Networks that block WebRTC media altogether (some VPNs and corporate
-firewalls) need another network; a phone hotspot usually works.
-[docs/guides/troubleshooting.md](docs/guides/troubleshooting.md) has more.
-</details>
+| Area | Links |
+|---|---|
+| **Architecture** | [HLD](docs/architecture/HLD.md) · [LLD](docs/architecture/LLD.md) · [Interview Engine](docs/architecture/interview-engine.md) · [Realtime & Providers](docs/architecture/realtime-and-providers.md) · [Data Model](docs/architecture/data-model.md) · [Quotas](docs/architecture/quotas.md) |
+| **Security & ADRs** | [Security Architecture](docs/architecture/security.md) · [Threat Model](docs/architecture/threat-model.md) · [ADRs](docs/architecture/adr) |
+| **Guides** | [Quickstart](docs/guides/quickstart-local.md) · [Configuration](docs/guides/configuration.md) · [Providers](docs/guides/providers.md) · [Deploy AWS](docs/guides/deploy-aws.md) · [Operations](docs/guides/operations.md) · [Testing](docs/guides/testing.md) · [Troubleshooting](docs/guides/troubleshooting.md) · [Walkthrough](docs/guides/walkthrough.md) · [Mobile Clients](docs/guides/mobile-clients.md) |
 
-## 🤝 Contributing, security and license
+---
 
-- [CONTRIBUTING.md](CONTRIBUTING.md): how to set up, the checks a pull request must pass, and the
-  coding conventions.
-- [SECURITY.md](SECURITY.md): how to report a vulnerability privately.
-- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
-- [MIT License](LICENSE).
+## Credits, security, and license
+
+- Based on the open-source **[Euron Open Conversation](LICENSE)** foundation (`Copyright (c) 2026 ENGAGESPHERE TECHNOLOGY PRIVATE LIMITED and the Euron Open Conversation contributors`).
+- **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- **Security Disclosures:** [SECURITY.md](SECURITY.md)
+- **License:** [MIT License](LICENSE)
